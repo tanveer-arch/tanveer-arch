@@ -1,46 +1,48 @@
-<h1 align="center">Hi 👋, I'm Tanveer</h1>
-<h3 align="center">CS Student | ML & Computer Vision Enthusiast | Open Source Learner</h3>
+<div align="center">
 
----
+![Tanveer Rajput — Open Source Contributor, AI/ML Engineer, Project Maintainer](./assets/hero.svg?v=1)
 
-🎓 Studying Computer Science at **Nirma University, Ahmedabad**  
-🔭 Currently working on **Space Debris Detection using YOLOv8**  
-🌱 Learning **Deep Learning, Computer Vision, FastAPI & System Design**  
-💬 Ask me about **Python, YOLOv8, ML, C++, Data Structures & Algorithms**  
-📫 Reach me at **[GitHub](https://github.com/tanveer-arch)**
+</div>
 
----
+## About
 
-## 🚀 Projects
+![What I bring and my interests](./assets/about-life.svg?v=1)
 
-- 🛸 **Space Debris Detection** — YOLOv8-based real-time detection system for space objects using deep learning
-- 🖥️ **CPU–I/O Timeline Visualizer & Context-Switch Analyzer** — Thread-based CPU scheduling simulator in C (FCFS, SJF, Priority, RR) with I/O burst simulation, Gantt chart logging, and performance metrics
-- 📐 **Adaptive Exam Seating Optimization System** — DAA project using a graph-based approach to optimize exam seating arrangements
-- 🤖 [FlowMindAI](https://github.com/tanveer-arch/flowmindai) — Python-based AI workflow project
-- 🌐 [SmartSetu](https://github.com/tanveer-arch/smartsetu) — TypeScript web application
-- 📚 **SUMIS** — Student/academic management information system project
+I'm **Tanveer Rajput**, a BTech AI/ML student at **Nirma University** (India). I contribute to major open-source projects, maintain two published developer tools, and build reliable AI agent tooling — evaluation, guardrails, and cost governance.
 
----
+## Strongest achievements
 
-## 🛠️ Tech Stack
+- **Merged PRs in major OSS projects:** NumPy [#33656](https://github.com/numpy/numpy/pull/33656), MNE-Python [#14635](https://github.com/mne-tools/mne-python/pull/14635), pandas [#70316](https://github.com/pandas-dev/pandas/pull/70316), OpenCV [#30072](https://github.com/opencv/opencv/pull/30072) and [#30774](https://github.com/opencv/opencv/pull/30774), JAX [#42478](https://github.com/jax-ml/jax/pull/42478), ripgrep [#3602](https://github.com/BurntSushi/ripgrep/pull/3602), and coverage.py [#2396](https://github.com/nedbat/coveragepy/pull/2396) (shipped in coverage 7.17.5).
+- **Maintainer of two PyPI-published tools:** [promptdrift](https://github.com/tanveer-arch/promptdrift) (`promptdrift-ci`) and [spendguard](https://github.com/tanveer-arch/spendguard) (`spendguard-mcp`).
+- **Selected for Nirma University's funded Smart Helmet research project** — ESP32 integration (GPS, IMU, radar, haptics, helmet-to-helmet communication).
+- **TetraTHON 2026: rank 8 of 44** (HealthSense AI).
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-FF4081?style=flat&logo=pytorch&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+## Projects
 
----
+| Project | What it does | Link |
+|---|---|---|
+| **promptdrift** | Git-native behavioral regression testing for AI agents — catch model drift in CI before it ships. Published on PyPI as `promptdrift-ci`. | [github.com/tanveer-arch/promptdrift](https://github.com/tanveer-arch/promptdrift) |
+| **spendguard** | MCP spend governor for AI agents on data warehouses — pre-flight cost estimates, budgets, and anomaly alerts. Published on PyPI as `spendguard-mcp`. | [github.com/tanveer-arch/spendguard](https://github.com/tanveer-arch/spendguard) |
+| **Agenstruct** | Local-first visual IDE for agent harness engineering — design the harness, keep the code, prove it works. | In development |
 
-## 📊 GitHub Stats
+## Stack
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tanveer-arch&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanveer-arch&layout=compact&theme=tokyonight" />
-</p>
+![Tech stack: Python, PyTorch, NumPy, pandas, scikit-learn, pytest, Git, GitHub Actions, Docker, FastAPI, TypeScript, React, ESP32](./assets/stack.svg?v=1)
 
----
+**Languages:** Python · TypeScript
+**AI/ML:** PyTorch · NumPy · pandas · scikit-learn
+**Tools & DevOps:** pytest · Git · GitHub Actions · Docker · FastAPI · React · ESP32
 
-⭐ *Open to collaborating on ML, CV, and open-source projects!*
+## Proof of work
+
+![Verified stats, December 2026](./assets/id-dashboard.svg?v=1)
+
+## Connect
+
+![Connect with Tanveer Rajput](./assets/connect.svg?v=1)
+
+- **GitHub:** [github.com/tanveer-arch](https://github.com/tanveer-arch)
+- **LinkedIn:** [linkedin.com/in/tanveer-rajput-9425a4380](https://www.linkedin.com/in/tanveer-rajput-9425a4380/)
+- **Email:** [rajputtanveer03@gmail.com](mailto:rajputtanveer03@gmail.com)
+
+Open to open-source collaboration and AI/ML opportunities.
