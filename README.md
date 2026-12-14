@@ -1,6 +1,6 @@
 <div align="center">
 
-# Tanveer Rajput
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0b0a17,50:123a5c,100:2bd9ff&height=220&section=header&text=Tanveer%20Rajput&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Open%20Source%20Contributor%20%C2%B7%20AI%2FML%20Engineer%20%C2%B7%20Project%20Maintainer&descSize=17&descAlignY=58&animation=fadeIn)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2BD9FF&center=true&vCenter=true&width=720&lines=Open+Source+Contributor;AI%2FML+Engineer;Maintainer+of+PromptDrift+%26+SpendGuard;Testing%2C+CI+%26+Agent+Tooling)](https://git.io/typing-svg)
 
@@ -16,6 +16,12 @@ and care about testing, CI, and reliable AI systems.
 </div>
 
 ---
+
+<div align="center">
+
+![Skill Icons](https://skillicons.dev/icons?i=python,pytorch,sklearn,ts,react,fastapi,docker,git,githubactions,linux&perline=10)
+
+</div>
 
 ## Proof, not promises
 
@@ -121,6 +127,14 @@ evals as first-class primitives, exporting clean Python you own.
 
 [![trophy](https://github-profile-trophy.vercel.app/?username=tanveer-arch&theme=tokyonight&no-frame=true&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
 
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=tanveer-arch&theme=tokyo-night&hide_border=true&area=true)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tanveer-arch/tanveer-arch/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tanveer-arch/tanveer-arch/output/github-contribution-grid-snake.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/tanveer-arch/tanveer-arch/output/github-contribution-grid-snake.svg">
+</picture>
+
 </div>
 
 ---
@@ -141,5 +155,7 @@ evals as first-class primitives, exporting clean Python you own.
 <div align="center">
 
 *Open to open-source mentorship programs, AI/ML internships, and collaboration on developer tooling.*
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:2bd9ff,50:123a5c,100:0b0a17&height=120&section=footer)
 
 </div>
