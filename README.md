@@ -66,3 +66,14 @@ Design the harness, own the code, prove it works. BUILD implemented, INTEGRATE i
 ### `05` education
 
 Nirma University — B.Tech, Artificial Intelligence & Machine Learning · 2024 – 2028
+
+### `06` live record
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=tanveer-arch&show_icons=true&theme=dark&hide_border=true&bg_color=050505&title_color=14b8a6&icon_color=14b8a6" alt="GitHub stats">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tanveer-arch&theme=dark&hide_border=true&background=050505&ring=14b8a6&fire=14b8a6&currStreakLabel=14b8a6" alt="GitHub streak">
+</p>
+
+### `07` honors
+
+WoCS 2026 selected project (promptdrift) · SWOC Season 7 contributor + project admin (promptdrift, spendguard, Agenstruct) · Nirma funded Smart Helmet research team
