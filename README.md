@@ -66,13 +66,24 @@ Catches behavioural regression when prompts or models change, before users do. B
 
 Design the harness, own the code, prove it works. BUILD implemented, INTEGRATE in progress, MIT licensed.
 
-<img src="assets/logo-ipl.svg" width="28" align="center"> **IPL Bayesian win probability** · statistical modelling · Spark
+<img src="assets/logo-ipl.svg" width="28" align="center"> **[IPL Bayesian win probability](https://github.com/tanveer-arch/ipl-bayesian-win-probability)** · statistical modelling · Spark
 
 22,381 over-states, held-out AUC **0.897**, hierarchical models compared honestly against pooled baseline.
 
 ### `04` stack
 
-<p align="center"><img src="assets/stack.svg" alt="Tech stack" width="100%"></p>
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white">
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
+<img src="https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white">
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+</p>
 
 ### `05` education
 
