@@ -30,6 +30,17 @@ Pre-accident risk estimation with ultrasonic/radar/IMU sensing, TTC risk bands, 
 
 13 merged PRs across the libraries ML runs on:
 
+<p>
+<img src="https://img.shields.io/badge/pandas-merged-150458?style=flat-square&logo=pandas&logoColor=white">
+<img src="https://img.shields.io/badge/NumPy-merged-013243?style=flat-square&logo=numpy&logoColor=white">
+<img src="https://img.shields.io/badge/MNE--Python-merged-0f766e?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/OpenCV-merged-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
+<img src="https://img.shields.io/badge/JAX-merged-4285F4?style=flat-square&logo=google&logoColor=white">
+<img src="https://img.shields.io/badge/ripgrep-merged-111827?style=flat-square&logo=rust&logoColor=white">
+<img src="https://img.shields.io/badge/coverage.py-merged-3776AB?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/ML4SCI-merged-6d28d9?style=flat-square&logo=github&logoColor=white">
+</p>
+
 | project | merged work |
 | --- | --- |
 | **pandas** | #70316, #70795 |
@@ -43,19 +54,19 @@ Pre-accident risk estimation with ultrasonic/radar/IMU sensing, TTC risk bands, 
 
 ### `03` featured work
 
-**[promptdrift](https://github.com/tanveer-arch/promptdrift)** · LLM evals · CI tooling
+<img src="assets/logo-promptdrift.svg" width="28" align="center"> **[promptdrift](https://github.com/tanveer-arch/promptdrift)** · LLM evals · CI tooling
 
 Catches behavioural regression when prompts or models change, before users do. Baseline recording, deterministic + semantic assertions, GitHub Action.
 
-**[spendguard](https://github.com/tanveer-arch/spendguard)** · MCP · data warehouses
+<img src="assets/logo-spendguard.svg" width="28" align="center"> **[spendguard](https://github.com/tanveer-arch/spendguard)** · MCP · data warehouses
 
 `estimate → cap → reconcile`: cost preview before an agent runs a warehouse query, ledger of estimate vs actual billed cost, dbt PR cost-delta Action. Full loop proven on live BigQuery.
 
-**[Agenstruct](https://github.com/tanveer-arch/agentstruct)** · agent harnesses · visual IDE
+<img src="assets/logo-agenstruct.svg" width="28" align="center"> **[Agenstruct](https://github.com/tanveer-arch/agentstruct)** · agent harnesses · visual IDE
 
 Design the harness, own the code, prove it works. BUILD implemented, INTEGRATE in progress, MIT licensed.
 
-**IPL Bayesian win probability** · statistical modelling · Spark
+<img src="assets/logo-ipl.svg" width="28" align="center"> **IPL Bayesian win probability** · statistical modelling · Spark
 
 22,381 over-states, held-out AUC **0.897**, hierarchical models compared honestly against pooled baseline.
 
@@ -70,7 +81,6 @@ Nirma University — B.Tech, Artificial Intelligence & Machine Learning · 2024 
 ### `06` live record
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tanveer-arch&show_icons=true&theme=dark&hide_border=true&bg_color=050505&title_color=14b8a6&icon_color=14b8a6" alt="GitHub stats">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=tanveer-arch&theme=dark&hide_border=true&background=050505&ring=14b8a6&fire=14b8a6&currStreakLabel=14b8a6" alt="GitHub streak">
 </p>
 
